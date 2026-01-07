@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  # Servis untuk Redis (Kriteria 4)
+  redis:
+    image: redis:latest
+    ports:
+      - "6379:6379"
+    restart: always
+
+  # Servis untuk RabbitMQ (Kriteria 1)
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"   # Port untuk pengiriman pesan
+      - "15672:15672" # Port untuk Dashboard Management
+    restart: always

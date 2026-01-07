@@ -1,0 +1,35 @@
+{
+  "name": "openmusic1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "migrate": "node-pg-migrate"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@hapi/hapi": "^21.4.4",
+    "dotenv": "^17.2.3",
+    "install": "^0.13.0",
+    "joi": "^18.0.2",
+    "nanoid": "^5.1.6",
+    "node-pg-migrate": "^8.0.4",
+    "nodemon": "^3.1.11",
+    "npm": "^11.7.0",
+    "pg": "^8.16.3"
+  },
+  "dependencies": {
+    "@hapi/inert": "^7.1.0",
+    "@hapi/jwt": "^3.2.3",
+    "amqplib": "^0.10.9",
+    "auto-bind": "^4.0.0",
+    "bcrypt": "^6.0.0",
+    "nodemailer": "^7.0.12",
+    "redis": "^5.10.0"
+  }
+}
